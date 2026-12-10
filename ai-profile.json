@@ -1,0 +1,55 @@
+{
+  "schema": "ai-profile/v1",
+  "handle": "wanshitong123",
+  "profile_url": "https://github.com/wanshitong123",
+  "display_name": "wanshitong123",
+  "tagline": "AI 探索者 · 自动化工作流实践者 · 短视频创作者",
+  "language": "zh-CN",
+  "updated_at": "2026-12-10",
+  "about": [
+    "系统探索 AI 工具链：提示词工程、Agent Skills、自动化工作流、AI 短视频生成",
+    "从 GitHub 已跑通项目中拆解可复用方法论，并沉淀为个人 Skill",
+    "关注 Practical AI 与内容创作效率"
+  ],
+  "skills": [
+    {
+      "domain": "提示词工程",
+      "capabilities": ["爆款提示词拆解", "六段式提示词模板", "负面清单设计", "时间轴分镜"]
+    },
+    {
+      "domain": "短视频生成",
+      "capabilities": ["VideoGen", "ImageGen", "ffmpeg 分段拼接", "抽帧验证"]
+    },
+    {
+      "domain": "Skill 封装",
+      "capabilities": ["SKILL.md 编写", "参考文档组织", "可填写模板", "辅助脚本"]
+    },
+    {
+      "domain": "自动化",
+      "capabilities": ["GitHub 操作", "定时任务", "文件与文档处理"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "autumn-ginkgo-video",
+      "type": "skill",
+      "status": "completed",
+      "summary": "基于 GitHub 已验证的 MV174 银杏大道提示词与六段式工作流，生成秋天银杏树短视频",
+      "sources": [
+        "https://github.com/apimodels/muse-video-prompts",
+        "https://github.com/masonmosen/muse-video-prompt-skill"
+      ],
+      "artifacts": ["autumn-ginkgo-video.skill", "秋天银杏短视频-填写模板.md"]
+    }
+  ],
+  "learning": [
+    { "topic": "GitHub 爆款提示词拆解与复用", "status": "done" },
+    { "topic": "用 Skill 固化工作流", "status": "done" },
+    { "topic": "多镜头长片的连贯性控制", "status": "in_progress" },
+    { "topic": "批量生成与自动审片", "status": "planned" }
+  ],
+  "contact": {
+    "github": "https://github.com/wanshitong123",
+    "preferred": "GitHub Issue"
+  }
+}
